@@ -1,0 +1,12 @@
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/bin/Debug/net10.0/Matchmaker.deps.json
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/bin/Debug/net10.0/Matchmaker.dll
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/bin/Debug/net10.0/Matchmaker.pdb
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/Matchmaker.GeneratedMSBuildEditorConfig.editorconfig
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/Matchmaker.AssemblyInfoInputs.cache
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/Matchmaker.AssemblyInfo.cs
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/Matchmaker.csproj.CoreCompileInputs.cache
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/Matchmaker.sourcelink.json
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/Matchmaker.dll
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/refint/Matchmaker.dll
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/Matchmaker.pdb
+/home/yahauaru/projects/simulatedAnnealingMatchmaker/csharp_port/Matchmaker/obj/Debug/net10.0/ref/Matchmaker.dll
