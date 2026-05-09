@@ -13,11 +13,22 @@ public class WaitTimeRulesBuilder : IRulesBuilder
             .OrderBy(kv => kv.Key)
             .ToList();
 
+        // Collect root-level fields that aren't structural
+        var rootFields = new Dictionary<string, object>();
+        foreach (var kv in rules)
+        {
+            if (kv.Key is "type" or "common_conditions" or "by_time")
+                continue;
+            rootFields[kv.Key] = kv.Value;
+        }
+
         var timeIntervals = new List<double>();
         var rulesCollections = new List<IRulesCollection>();
         foreach (var (t, timeRules) in byTime)
         {
-            var fullRules = new Dictionary<string, object>(commonConditions);
+            var fullRules = new Dictionary<string, object>(rootFields);
+            foreach (var kv in commonConditions)
+                fullRules[kv.Key] = kv.Value;
             foreach (var kv in timeRules)
                 fullRules[kv.Key] = kv.Value;
             timeIntervals.Add(t);
@@ -35,11 +46,21 @@ public class WaitTimeRulesBuilder : IRulesBuilder
             .OrderBy(kv => kv.Key)
             .ToList();
 
+        var rootFields = new Dictionary<string, object>();
+        foreach (var kv in rules)
+        {
+            if (kv.Key is "type" or "common_conditions" or "by_time")
+                continue;
+            rootFields[kv.Key] = kv.Value;
+        }
+
         var timeIntervals = new List<double>();
         var timeBuilders = new List<IQueueKeyBuilder>();
         foreach (var (t, timeRules) in byTime)
         {
-            var fullRules = new Dictionary<string, object>(commonConditions);
+            var fullRules = new Dictionary<string, object>(rootFields);
+            foreach (var kv in commonConditions)
+                fullRules[kv.Key] = kv.Value;
             foreach (var kv in timeRules)
                 fullRules[kv.Key] = kv.Value;
             timeIntervals.Add(t);

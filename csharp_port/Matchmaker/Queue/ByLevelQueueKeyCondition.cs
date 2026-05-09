@@ -10,8 +10,13 @@ public class ByLevelQueueKeyCondition : IQueueKeyCondition
 
     public ByLevelQueueKeyCondition(Dictionary<string, object> rules)
     {
-        var common = (Dictionary<string, object>)rules["common_conditions"];
-        var byLevel = (Dictionary<string, object>)common["by_level"];
+        Dictionary<string, object> source;
+        if (rules.TryGetValue("common_conditions", out var cc) && cc is Dictionary<string, object> common)
+            source = common;
+        else
+            source = rules;
+
+        var byLevel = (Dictionary<string, object>)source["by_level"];
         _maxLevelDifference = (int)byLevel["max_level_difference"];
         _minLevel = (int)byLevel["min_level"];
         _maxLevel = (int)byLevel["max_level"];

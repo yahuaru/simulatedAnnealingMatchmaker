@@ -1,0 +1,50 @@
+test_battle_group:
+  type: base
+  teams_num: 3
+  min_team_size: 3
+  max_team_size: 3
+  player_type_num_diff:
+    alpha: 0
+    beta: 0
+    gamma: 0
+  initial_temperature: 3
+
+4v4_battle:
+  type: base
+  teams_num: 2
+  min_team_size: 4
+  max_team_size: 4
+  player_type_num_diff:
+    alpha: 1
+    beta: 1
+    gamma: 1
+  initial_temperature: 4
+  by_level:
+    max_level_difference: 2
+    min_level: 1
+    max_level: 10
+
+timed_match:
+  type: by_time
+  teams_num: 3
+  min_team_size: 3
+  max_team_size: 3
+  common_conditions:
+    player_type_num_diff:
+      alpha: 1
+      beta: 1
+      gamma: 1
+    by_level:
+      max_level_difference: 2
+      min_level: 1
+      max_level: 10
+  by_time:
+    "0.0":
+      initial_temperature: 4
+      max_level_difference: 1
+    "30.0":
+      initial_temperature: 6
+      max_level_difference: 3
+    "60.0":
+      initial_temperature: 8
+      max_level_difference: 5
